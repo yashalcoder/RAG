@@ -1,0 +1,24 @@
+Parts of RAG:
+1-Retrival (semantic search) (make embedding of doucmntsaccording to context(called semantic search) and also make embedding for query(prompt) and then based on similarity retrieve.)
+2-Augmented (context injection) (glue to integrate docuemnts in prompt for model)
+3-generation (smart responses) (generate response by giving documents and prompt)
+
+important for RAG
+1-chunking strategy
+2-embedding strategy
+3-retrieval strategy
+
+lab EXAMPLE:
+read dataset carefully
+1-db init chroma db like vector db
+2-chunk dataset with overlap increase 40%accuracy
+3- Understand How Embeddings Work(Purpose: Learn how AI converts text to math BEFORE processing real documents)
+(NOW AUGMENTED START)
+4-✔ Reads every .md document
+✔ Splits it into small overlapping chunks
+✔ Converts each chunk into embeddings
+✔ Saves everything into ChromaDB
+✔ Gives you a RAG-ready database
+5-Activate Semantic Search Superpowers
+6-Complete RAG Pipeline Test
+Complete RAG Pipeline Flow
